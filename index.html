@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Kidney Failure Risk Equation</title>
 <style>
 :root {color-scheme:light; font: 17px/1.5 system-ui,sans-serif; background:#eef3f5; color:#16303a}
@@ -73,17 +73,20 @@ a {color:#075e59}
 textarea{width:100%;font:inherit}
 #notice{min-height:1.4em}
 </style>
+<script defer src="../common-calc-files/v1/navigation.js?v=adult-adhd-screen"></script>
 </head>
 <body>
 <div class="calculator-shell">
 <nav class="calculator-menu card" aria-label="Calculators"><h2>Calculators</h2>
 <ul>
-<li><a href="https://glsmith7.github.io/bmi/">Body mass index</a></li>
-<li><a href="https://glsmith7.github.io/framingham/">Framingham risk</a></li>
-<li><a href="https://glsmith7.github.io/eds/">hEDS criteria</a></li>
-<li><a href="https://glsmith7.github.io/preg-calc/">Pregnancy dating</a></li>
-<li><a href="#kfre" aria-current="page">Kidney failure risk</a></li>
-</ul>
+    <li><a href="https://glsmith7.github.io/adult-adhd-screen/">Adult ADHD screening</a></li>
+    <li><a href="https://glsmith7.github.io/bmi/">Body mass index</a></li>
+    <li><a href="https://glsmith7.github.io/framingham/">Framingham risk</a></li>
+    <li><a href="https://glsmith7.github.io/eds/">hEDS criteria</a></li>
+    <li><a href="#kfre" aria-current="page">Kidney failure risk</a></li>
+    <li><a href="https://glsmith7.github.io/preg-calc/">Pregnancy dating</a></li>
+    <li><a href="https://glsmith7.github.io/pots/">Serial blood pressure and heart rate tabulation.</a></li>
+  </ul>
 </nav>
 <main id="kfre">
 <header><h1>Kidney Failure Risk Equation</h1><p>Four-variable KFRE · North American calibration</p></header>
